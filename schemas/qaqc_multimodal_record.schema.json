@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sitepulse-foundry.cloud.run/schemas/qaqc_multimodal_record.schema.json",
+  "title": "SitePulse QA/QC Multimodal Record (SKU SD-01 / SD-02)",
+  "type": "object",
+  "required": ["record_id", "sku", "file_name", "trade", "weather_lighting", "sha256"],
+  "properties": {
+    "record_id": { "type": "string", "pattern": "^(SD|SYNTHETIC)-[A-Z0-9-]+$" },
+    "sku": { "type": "string", "enum": ["SD-01", "SD-02"] },
+    "file_name": { "type": "string" },
+    "pair_id": { "type": ["string", "null"], "description": "Shared identifier linking before_defect and after_remediation frames." },
+    "pair_stage": { "type": ["string", "null"], "enum": ["before_defect", "after_remediation", "standalone", null] },
+    "trade": {
+      "type": "string",
+      "enum": [
+        "structural_rebar",
+        "structural_concrete",
+        "steel_metalwork",
+        "waterproofing",
+        "hydraulic_drainage",
+        "earthwork_geotech",
+        "pavement_civil",
+        "occupational_safety",
+        "site_general_qaqc"
+      ]
+    },
+    "weather_lighting": { "type": "string", "enum": ["daylight", "night", "rain", "typhoon_flood_prep"] },
+    "engineering_note_zh": { "type": "string" },
+    "engineering_note_en": { "type": "string" },
+    "remediation_note_zh": { "type": ["string", "null"] },
+    "remediation_note_en": { "type": ["string", "null"] },
+    "defect_classes": { "type": "array", "items": { "type": "string" } },
+    "instrument_measurement": {
+      "type": ["object", "null"],
+      "properties": {
+        "instrument_type": { "type": "string" },
+        "standard": { "type": "string" },
+        "unit": { "type": "string" },
+        "value": { "type": "number" }
+      }
+    },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}

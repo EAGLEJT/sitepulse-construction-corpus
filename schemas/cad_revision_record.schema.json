@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sitepulse-foundry.cloud.run/schemas/cad_revision_record.schema.json",
+  "title": "SitePulse CAD Revision Delta & RFI Record (SKU SD-03)",
+  "type": "object",
+  "required": ["pair_id", "sku", "discipline", "revision_type", "before_pdf", "after_pdf", "pixel_delta_pct", "rfi_summary_zh", "rfi_summary_en"],
+  "properties": {
+    "pair_id": { "type": "string" },
+    "sku": { "type": "string", "const": "SD-03" },
+    "discipline": { "type": "string" },
+    "revision_type": { "type": "string", "enum": ["geometry_revision", "as_built_control"] },
+    "before_pdf": { "type": "string" },
+    "after_pdf": { "type": "string" },
+    "pixel_delta_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+    "linked_site_photos": { "type": "array", "items": { "type": "string" } },
+    "rfi_summary_zh": { "type": "string" },
+    "rfi_summary_en": { "type": "string" },
+    "zero_font_layer_verified": { "type": "boolean" },
+    "title_block_redacted": { "type": "boolean" }
+  }
+}

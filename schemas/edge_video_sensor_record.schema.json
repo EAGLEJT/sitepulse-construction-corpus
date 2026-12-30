@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sitepulse-foundry.cloud.run/schemas/edge_video_sensor_record.schema.json",
+  "title": "SitePulse Edge Action Video & Relative Telemetry Record (SKU SD-04)",
+  "type": "object",
+  "required": ["asset_id", "sku", "modality", "sha256"],
+  "properties": {
+    "asset_id": { "type": "string" },
+    "sku": { "type": "string", "const": "SD-04" },
+    "modality": { "type": "string", "enum": ["muted_action_video", "hydraulic_sensor_series", "rtk_elevation_series", "multi_epoch_image"] },
+    "file_name": { "type": "string" },
+    "duration_sec": { "type": ["number", "null"], "minimum": 0 },
+    "fps": { "type": ["number", "null"] },
+    "audio_tracks": { "type": "integer", "const": 0 },
+    "gps_stripped": { "type": "boolean", "const": true },
+    "activity_label_en": { "type": "string" },
+    "activity_label_zh": { "type": "string" },
+    "relative_time_unit": { "type": ["string", "null"], "enum": ["seconds_from_start", "minutes_from_start", "epoch_index", null] },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}
