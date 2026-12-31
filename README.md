@@ -47,10 +47,24 @@ What it verifies automatically:
 3. **Binary PDF `/Font` scan** confirming `0` hidden text layers across all `.pdf` CAD sheets.
 4. **JSONL parse & PII leak scan** confirming valid JSON objects with zero raw phone numbers, email addresses, or unredacted WGS84 coordinate strings.
 
-Run the verifier's own unit test suite:
+Run the verifier and dataloader unit test suites:
 
 ```bash
 python3 -m unittest discover -s tests -v
+```
+
+### Quick-Start PyTorch-Compatible Dataloaders (`loaders/sitepulse_loader.py`)
+
+Zero external dependencies (`__len__` / `__getitem__` compatible with `torch.utils.data.DataLoader`):
+
+```python
+from loaders import SitePulseQAQCLoader, SitePulseCADLoader, SitePulseEdgeVideoSensorLoader
+
+qaqc = SitePulseQAQCLoader("/path/to/SitePulse-Construction-QAQC-v1-TEASER-24")
+pairs = qaqc.iter_pairs()          # Matched Before/After defect -> remediation pairs + COCO boxes
+
+cad = SitePulseCADLoader("/path/to/SitePulse-CAD-Revisions-v2-TEASER-5PAIRS", only_geometry_revisions=True)
+vid = SitePulseEdgeVideoSensorLoader("/path/to/SitePulse-EdgeVideo-Sensor-v2-TEASER")
 ```
 
 ---
