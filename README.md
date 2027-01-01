@@ -1,8 +1,9 @@
 # SitePulse Construction Multimodal Corpus (v2.0.1 Audited)
 
-**Official Datasheets, COCO/JSONL Schemas, Synthetic Loader Examples, and Independent Forensic Compliance Verifier** for the **SitePulse Data Foundry** physical-world civil, structural, and hydraulic engineering corpus.
+**Official Datasheets, COCO/JSONL Schemas, PyTorch-Compatible Dataloaders, Synthetic Examples, and Independent Forensic Compliance Verifier** for **SitePulse — an [INLUX](https://sitepulsefoundry.com/) Data Foundry** physical-world civil, structural, and hydraulic engineering corpus.
 
-> **Live Specimen Portal & Evaluation Teaser Requests:** **[https://sitepulse-foundry.cloud.run/datasets](https://sitepulse-foundry.cloud.run/datasets)**
+> **Live Specimen Portal & Enterprise Inquiries:** **[https://sitepulsefoundry.com/](https://sitepulsefoundry.com/)** (`https://sitepulse-foundry.cloud.run/datasets`)
+> **Instant Self-Serve Starter Packs (Academic `$299` / Startup `$990`):** **[https://starter.sitepulsefoundry.com/](https://starter.sitepulsefoundry.com/)**
 > - **Enterprise / Frontier AI Labs / Data Brokers:** `alex@sitepulsefoundry.com`
 > - **Universities / Academic Research / Benchmark Co-Authorship:** `licensing@sitepulsefoundry.com`
 
@@ -85,11 +86,19 @@ Three visually audited **Evaluation Teaser Packs** (evaluation-only, non-trainin
 2. **CAD Revision Teaser (`SD-03`)**: 5 complete CAD revision pairs (10 zero-text PDFs) + linked site photos + bilingual PE-grade RFI JSONL.
 3. **Edge Video & Sensor Teaser (`SD-04`)**: 4 muted H.264 action clips + 12 relative-time hydraulic/RTK telemetry series.
 
-**Licensing Options**:
-- **Commercial Non-Exclusive AI Training License** (individual SKU or full tri-modality bundle; optional 12-month category exclusive window).
-- **University / Academic Non-Commercial Research License** (Taiwan NSTC / small-procurement friendly tiers, formal invoice & license agreement, and benchmark paper co-authorship welcome).
+**Licensing & Self-Serve Options**:
+- **Instant Self-Serve Starter Packs ([starter.sitepulsefoundry.com](https://starter.sitepulsefoundry.com/))**:
+  - **Academic / R&D Starter Pack (`$299`)** & **Startup Production Eval Pack (`$990`)** via Polar MoR (`POLAR* INLUX`) — instant global card checkout and commercial invoice.
+- **Commercial Non-Exclusive AI Training License**: Individual SKU or full tri-modality Master bundle (`1,164` audited frames, `401` QA/QC pairs, `31` CAD pairs, `38` action clips, `102` telemetry series); optional 12-month category exclusive window.
+- **University / Academic Non-Commercial Research License**: Taiwan NSTC / small-procurement friendly tiers, formal invoice & license agreement, and benchmark paper co-authorship welcome.
 
-Request Evaluation Teaser Packs or licensing terms via **[https://sitepulse-foundry.cloud.run/datasets](https://sitepulse-foundry.cloud.run/datasets)** or email `alex@sitepulsefoundry.com` / `licensing@sitepulsefoundry.com`.
+**In-Production Batch 3 Expansion (`v3.0`, Zero-Overlap SHA-256 Verified)**:
+- **`SD-03` CAD Scaling (`+40–60` pairs → `70–90` total)**: Substantive geometry revisions (`≥1.0%` pixel delta) + 0 `/Font` PDFs + bilingual PE-grade RFIs.
+- **`SD-02` QA/QC Scaling (`+1,200–1,500` frames → `2,500+` total)**: `+500` Before/After pairs, `+1,500` defect bounding boxes (`2,000+` total), `+80–150` physical instrument readings, `+150–250` night/rain/typhoon frames, and 4-stage bilingual VLM Chain-of-Thought reasoning.
+- **New `SD-05` Agentic Construction Workflow Corpus (`200–500` redacted docs)**: Structured bilingual JSONL extracted from QC checklists, NCR/CAR remediation logs, and material test reports.
+- **`SD-04` Temporal Action Video Scaling (`+40–60` muted 24fps clips → `80–100+` total)**: Upgraded with frame-accurate `action_segments` and `camera_view` labels.
+
+Request free Evaluation Teaser Packs, reserve Batch 3 early access, or negotiate enterprise licensing via **[https://sitepulsefoundry.com/](https://sitepulsefoundry.com/)** or email `alex@sitepulsefoundry.com` / `licensing@sitepulsefoundry.com`.
 
 ---
 
@@ -100,4 +109,4 @@ If you reference the SitePulse Construction Multimodal Corpus schema or benchmar
 ## License & IP Notice
 
 - Code, JSON Schemas, synthetic examples, and documentation in this repository are released under the **MIT License** ([`LICENSE`](./LICENSE)).
-- **No raw site photographs, CAD drawings, videos, or proprietary sensor recordings are hosted in this public repository.** All SitePulse dataset media and annotations remain the sole intellectual property of **SitePulse Data Foundry** and require an executed Evaluation or Commercial/Academic License Agreement.
+- **No raw site photographs, CAD drawings, videos, or proprietary sensor recordings are hosted in this public repository.** All SitePulse dataset media and annotations remain the sole intellectual property of **SitePulse — an INLUX Data Foundry** and require an executed Evaluation or Commercial/Academic License Agreement.
