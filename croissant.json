@@ -43,7 +43,7 @@
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "name": "SitePulse Construction Multimodal Corpus",
   "alternateName": "sitepulse-construction-corpus",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "datePublished": "2027-01-02",
   "url": "https://sitepulsefoundry.com/",
   "sameAs": [

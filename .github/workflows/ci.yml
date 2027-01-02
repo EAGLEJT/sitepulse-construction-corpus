@@ -20,3 +20,9 @@ jobs:
         run: python3 tools/validate_croissant.py croissant.json
       - name: Run 30-second researcher quickstart harness
         run: python3 tools/benchmark_quickstart.py
+      - name: Verify Quantitative VLM & COCO Eval Harness (oracle + null baseline)
+        run: |
+          python3 tools/eval_sitepulse_benchmark.py --oracle --md-out /tmp/scorecard_oracle.md
+          python3 tools/eval_sitepulse_benchmark.py --null-baseline --md-out /tmp/scorecard_null.md
+      - name: Verify Hugging Face Datasets / Parquet Exporter
+        run: python3 tools/export_hf_parquet.py --out /tmp/sitepulse_hf_smoke --format auto
