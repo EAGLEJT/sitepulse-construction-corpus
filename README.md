@@ -1,16 +1,32 @@
-# SitePulse Construction Multimodal Corpus (v2.1.0 Audited · MLCommons Croissant 1.1 + RAI)
+# SitePulse Construction Multimodal Corpus (v2.2.0 Audited · MLCommons Croissant 1.1 + RAI)
 
 [![SitePulse Corpus CI](https://github.com/EAGLEJT/sitepulse-construction-corpus/actions/workflows/ci.yml/badge.svg)](https://github.com/EAGLEJT/sitepulse-construction-corpus/actions/workflows/ci.yml)
 [![MLCommons Croissant 1.1 + RAI](https://img.shields.io/badge/MLCommons%20Croissant-1.1%20%2B%20RAI-10b981)](./croissant.json)
 [![EU AI Act Art. 10](https://img.shields.io/badge/EU%20AI%20Act%20Art.%2010-Provenance%20Ready-38bdf8)](./COMPLIANCE_ATTESTATION.md)
-[![Instant Self-Serve Starter](https://img.shields.io/badge/Starter%20Pack-%24299%20Academic%20%7C%20%24990%20Startup-e2b86b)](https://starter.sitepulsefoundry.com/)
+[![Instant Self-Serve Polar Checkout](https://img.shields.io/badge/Self--Serve%20Packs-%24199%20Academic%20%7C%20%24790%20Commercial-e2b86b)](https://starter.sitepulsefoundry.com/)
 
-**Official MLCommons Croissant 1.1 + Responsible AI Metadata ([`croissant.json`](./croissant.json)), Datasheets, COCO/JSONL Schemas, PyTorch-Compatible Dataloaders, Two-Stage Forensic Compliance Attestation ([`COMPLIANCE_ATTESTATION.md`](./COMPLIANCE_ATTESTATION.md)), and Commercial/Subscription License Terms ([`COMMERCIAL_LICENSE_TERMS.md`](./COMMERCIAL_LICENSE_TERMS.md))** for **SitePulse — an [INLUX](https://sitepulsefoundry.com/) Data Foundry** physical-world civil, structural, and hydraulic engineering corpus.
+**Official MLCommons Croissant 1.1 + Responsible AI Metadata ([`croissant.json`](./croissant.json)), Zero-Download Visual Inspection Plates, Datasheets, COCO/JSONL Schemas, PyTorch-Compatible Dataloaders, Two-Stage Forensic Compliance Attestation ([`COMPLIANCE_ATTESTATION.md`](./COMPLIANCE_ATTESTATION.md)), and Commercial/Subscription License Terms ([`COMMERCIAL_LICENSE_TERMS.md`](./COMMERCIAL_LICENSE_TERMS.md))** for **SitePulse — an [INLUX](https://sitepulsefoundry.com/) Data Foundry** physical-world civil, structural, and hydraulic engineering corpus.
 
-> **Live Specimen Portal & Enterprise Inquiries:** **[https://sitepulsefoundry.com/](https://sitepulsefoundry.com/)** (`https://sitepulse-foundry.cloud.run/datasets`)
-> **Instant Self-Serve Starter Packs (Academic `$299` / Startup `$990`):** **[https://starter.sitepulsefoundry.com/](https://starter.sitepulsefoundry.com/)**
-> - **Enterprise / Frontier AI Labs / Data Brokers:** `alex@sitepulsefoundry.com`
-> - **Universities / Academic Research / Benchmark Co-Authorship:** `licensing@sitepulsefoundry.com`
+> **Live Specimen Portal:** **[https://sitepulsefoundry.com/](https://sitepulsefoundry.com/)** (`https://sitepulse-foundry.cloud.run/datasets`)
+> **Instant Self-Serve Polar Checkout (`POLAR* INLUX`, global card + automated invoice):**
+> - **Academic / R&D Eval Pack (`$199`, 100 Gold Pairs):** **[Buy Now via Polar →](https://buy.polar.sh/polar_cl_ubA2wqYRxz1milM1eb2XcVF9L9aSKYLABStvJ0Qzfvr)**
+> - **Commercial Eval & SFT Seed Pack (`$790`, Full Clean Seed Corpus):** **[Buy Now via Polar →](https://buy.polar.sh/polar_cl_uNXxugDKWrMOWl7d5UfI6NzbfyrAuQlRZcNKn1MQOqi)**
+> - **Enterprise / Frontier AI Labs / Custom PO:** `alex@sitepulsefoundry.com` · **Universities / Benchmark Co-Authorship:** `licensing@sitepulsefoundry.com`
+
+---
+
+## Zero-Download Visual Sample Inspection (Forensically Audited)
+
+Inspect real redacted specimens from all 3 modalities directly in your browser before downloading any archive (100% Stage-1 binary + Stage-2 human-visual verified: `0` EXIF/GPS, `0` `/Font` PDF layers, `0` audio streams, `0` unblurred faces/plates/seals):
+
+### 1. QA/QC Causal Before/After Closure Pair + COCO Boxes (`SKU SD-01/02`)
+![SitePulse QA/QC Before After COCO Preview](./assets/preview_qaqc_before_after_coco.png)
+
+### 2. Zero-`/Font` Rasterized CAD Structural Revision Delta (`SKU SD-03`)
+![SitePulse Zero-Font CAD Revision Preview](./assets/preview_cad_zero_font_diff.png)
+
+### 3. Muted H.264 1080p Edge Robotics & Site Action Strip (`SKU SD-04`)
+![SitePulse Edge Video Temporal Strip Preview](./assets/preview_edge_video_keyframes.png)
 
 ---
 
@@ -28,7 +44,7 @@ python3 tools/benchmark_quickstart.py --bundle /path/to/SitePulse-Construction-Q
 
 ---
 
-## Audited Corpus Ledger (`Release v2.0.1` · Croissant Manifest `v2.1.0`)
+## Audited Corpus Ledger (`Release v2.0.1` · Croissant Manifest `v2.2.0`)
 
 All assets are originally captured inside private civil, structural, and hydraulic engineering supervision workflows in **Taiwan** — providing a **sovereign, non-China, rights-cleared IP provenance chain** (zero web scraping, full file-level SHA-256 chain of custody, EU AI Act Article 10 provenance ready).
 
@@ -108,8 +124,10 @@ Three visually audited **Evaluation Teaser Packs** (evaluation-only, non-trainin
 3. **Edge Video & Sensor Teaser (`SD-04`)**: 4 muted H.264 action clips + 12 relative-time hydraulic/RTK telemetry series.
 
 **Licensing & Self-Serve Options**:
-- **Instant Self-Serve Starter Packs ([starter.sitepulsefoundry.com](https://starter.sitepulsefoundry.com/))**:
-  - **Academic / R&D Starter Pack (`$299`)** & **Startup Production Eval Pack (`$990`)** via Polar MoR (`POLAR* INLUX`) — instant global card checkout and commercial invoice.
+- **Instant Self-Serve Polar Checkout ([starter.sitepulsefoundry.com](https://starter.sitepulsefoundry.com/))**:
+  - **Academic / R&D Eval Pack (`$199`, 100 Gold Pairs)**: [Instant Polar Checkout →](https://buy.polar.sh/polar_cl_ubA2wqYRxz1milM1eb2XcVF9L9aSKYLABStvJ0Qzfvr)
+  - **Commercial Eval & SFT Seed Pack (`$790`, Full Clean Seed Corpus)**: [Instant Polar Checkout →](https://buy.polar.sh/polar_cl_uNXxugDKWrMOWl7d5UfI6NzbfyrAuQlRZcNKn1MQOqi)
+  - Global card checkout & automated VAT/commercial invoice via Polar MoR (`POLAR* INLUX`).
 - **Commercial Non-Exclusive AI Training License**: Individual SKU or full tri-modality Master bundle (`1,164` audited frames, `401` QA/QC pairs, `31` CAD pairs, `38` action clips, `102` telemetry series); optional 12-month category exclusive window.
 - **University / Academic Non-Commercial Research License**: Taiwan NSTC / small-procurement friendly tiers, formal invoice & license agreement, and benchmark paper co-authorship welcome.
 
@@ -130,4 +148,4 @@ If you reference the SitePulse Construction Multimodal Corpus schema or benchmar
 ## License & IP Notice
 
 - Code, JSON Schemas, synthetic examples, and documentation in this repository are released under the **MIT License** ([`LICENSE`](./LICENSE)).
-- **No raw site photographs, CAD drawings, videos, or proprietary sensor recordings are hosted in this public repository.** All SitePulse dataset media and annotations remain the sole intellectual property of **SitePulse — an INLUX Data Foundry** and require an executed Evaluation or Commercial/Academic License Agreement.
+- Only 3 low-resolution, annotated, forensically redacted visual inspection plates (`assets/preview_*.png`) are embedded for browser preview. **No raw high-resolution site photographs, CAD drawings, videos, or proprietary sensor archives are hosted in this public repository.** All SitePulse dataset media and annotations remain the sole intellectual property of **SitePulse — an INLUX Data Foundry** and require an executed Evaluation or Commercial/Academic License Agreement.
