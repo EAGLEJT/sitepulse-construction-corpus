@@ -1,12 +1,13 @@
-# SitePulse Construction Multimodal Corpus (v2.3.0 Audited · MLCommons Croissant 1.1 + RAI · HF Parquet Ready)
+# SitePulse Construction Multimodal Corpus (v2.4.0 Audited · MLCommons Croissant 1.1 + RAI · Bilingual Truth Gate v4.0)
 
 [![SitePulse Corpus CI](https://github.com/EAGLEJT/sitepulse-construction-corpus/actions/workflows/ci.yml/badge.svg)](https://github.com/EAGLEJT/sitepulse-construction-corpus/actions/workflows/ci.yml)
+[![Frontier Peer Radar](https://github.com/EAGLEJT/sitepulse-construction-corpus/actions/workflows/frontier-copy-radar.yml/badge.svg)](https://github.com/EAGLEJT/sitepulse-construction-corpus/actions/workflows/frontier-copy-radar.yml)
 [![MLCommons Croissant 1.1 + RAI](https://img.shields.io/badge/MLCommons%20Croissant-1.1%20%2B%20RAI-10b981)](./croissant.json)
 [![Hugging Face Dataset Card](https://img.shields.io/badge/Hugging%20Face-Parquet%20%26%20YAML%20Card-fbbf24)](./HF_DATASET_CARD.md)
 [![EU AI Act Art. 10](https://img.shields.io/badge/EU%20AI%20Act%20Art.%2010-Provenance%20Ready-38bdf8)](./COMPLIANCE_ATTESTATION.md)
 [![Instant Self-Serve Polar Checkout](https://img.shields.io/badge/Self--Serve%20Packs-%24199%20Academic%20%7C%20%24790%20Commercial-e2b86b)](https://starter.sitepulsefoundry.com/)
 
-**Official MLCommons Croissant 1.1 + Responsible AI Metadata ([`croissant.json`](./croissant.json)), Quantitative VLM & COCO Eval Harness ([`tools/eval_sitepulse_benchmark.py`](./tools/eval_sitepulse_benchmark.py)), Hugging Face Datasets / Apache Parquet Exporter ([`tools/export_hf_parquet.py`](./tools/export_hf_parquet.py) + [`HF_DATASET_CARD.md`](./HF_DATASET_CARD.md)), Zero-Download Visual Inspection Plates, Datasheets, COCO/JSONL Schemas, PyTorch-Compatible Dataloaders, Two-Stage Forensic Compliance Attestation ([`COMPLIANCE_ATTESTATION.md`](./COMPLIANCE_ATTESTATION.md)), and Commercial/Subscription License Terms ([`COMMERCIAL_LICENSE_TERMS.md`](./COMMERCIAL_LICENSE_TERMS.md))** for **SitePulse — an [INLUX](https://sitepulsefoundry.com/) Data Foundry** physical-world civil, structural, and hydraulic engineering corpus.
+**Official MLCommons Croissant 1.1 + Responsible AI Metadata ([`croissant.json`](./croissant.json)), Quantitative VLM & COCO Eval Harness ([`tools/eval_sitepulse_benchmark.py`](./tools/eval_sitepulse_benchmark.py)), Bilingual Copy & Data Truth Gate v4.0 ([`tools/bilingual_copy_gate.py`](./tools/bilingual_copy_gate.py)) + 60-Item Frozen Bilingual Eval Suite ([`schemas/benchmarks/bilingual_copy_eval_v1.jsonl`](./schemas/benchmarks/bilingual_copy_eval_v1.jsonl)), Weekly Frontier Peer Radar ([`tools/frontier_peer_scanner.py`](./tools/frontier_peer_scanner.py)), Hugging Face Datasets / Apache Parquet Exporter ([`tools/export_hf_parquet.py`](./tools/export_hf_parquet.py) + [`HF_DATASET_CARD.md`](./HF_DATASET_CARD.md)), Zero-Download Visual Inspection Plates, Datasheets, PyTorch-Compatible Dataloaders, Two-Stage Forensic Compliance Attestation ([`COMPLIANCE_ATTESTATION.md`](./COMPLIANCE_ATTESTATION.md)), and Commercial/Subscription License Terms ([`COMMERCIAL_LICENSE_TERMS.md`](./COMMERCIAL_LICENSE_TERMS.md))** for **SitePulse (an [INLUX](https://sitepulsefoundry.com/) Data Foundry)** physical-world civil, structural, and hydraulic engineering corpus.
 
 > **Live Specimen Portal:** **[https://sitepulsefoundry.com/](https://sitepulsefoundry.com/)** (`https://sitepulse-foundry.cloud.run/datasets`)
 > **Instant Self-Serve Polar Checkout (`POLAR* INLUX`, global card + automated invoice):**
@@ -31,9 +32,9 @@ Inspect real redacted specimens from all 3 modalities directly in your browser b
 
 ---
 
-## 30-Second Researcher Quickstart, Quantitative Eval Harness & Hugging Face Parquet Export (Zero Dependencies)
+## 30-Second Researcher Quickstart, Quantitative Eval Harness, Bilingual Truth Gate v4.0 & HF Parquet Export
 
-Verify our **MLCommons Croissant 1.1 + RAI** manifest, benchmark any VLM/detector (`mAP@0.50:0.95`, Before/After causal closure accuracy, safety-critical **False-Pass Hallucination Rate**, and CAD revision delta MAE), or export any licensed bundle directly into **Hugging Face Datasets / Apache Parquet** format in seconds:
+Verify our **MLCommons Croissant 1.1 + RAI** manifest, audit bilingual annotation quality (`0` CJK-in-EN leaks, `0` Simplified Chinese, `0` OCR garble, `0` real street PII, `>=90/100` craft score), benchmark any VLM/detector (`mAP@0.50:0.95`, Before/After causal closure accuracy, safety-critical **False-Pass Hallucination Rate**, and CAD revision delta MAE), or export any licensed bundle into **Hugging Face Datasets / Apache Parquet** in seconds:
 
 ```bash
 git clone https://github.com/EAGLEJT/sitepulse-construction-corpus.git
@@ -42,10 +43,14 @@ cd sitepulse-construction-corpus
 # 1. Validate Croissant 1.1 + synthetic schema + forensic verifier
 python3 tools/benchmark_quickstart.py
 
-# 2. Score any VLM / YOLO / RT-DETR model predictions (or run --oracle / --null-baseline sanity bounds)
+# 2. Enforce Bilingual Copy & Data Truth Gate v4.0 on any JSONL annotation file or commercial doc
+python3 tools/bilingual_copy_gate.py README.md --lang en
+python3 tools/frontier_peer_scanner.py --offline --md-out copy_gate_report.md
+
+# 3. Score any VLM / YOLO / RT-DETR model predictions (or run --oracle / --null-baseline sanity bounds)
 python3 tools/eval_sitepulse_benchmark.py --bundle /path/to/SitePulse-Construction-QAQC-v1-TEASER-24 --oracle --md-out scorecard.md
 
-# 3. Export any Teaser or Master bundle to Hugging Face Datasets (native Snappy Parquet when pyarrow installed, JSONL + Arrow schema fallback)
+# 4. Export any Teaser or Master bundle to Hugging Face Datasets (native Snappy Parquet when pyarrow installed, JSONL + Arrow schema fallback)
 python3 tools/export_hf_parquet.py --bundle /path/to/SitePulse-Construction-QAQC-v1-TEASER-24 --out ./hf_sitepulse_qaqc --format auto
 ```
 

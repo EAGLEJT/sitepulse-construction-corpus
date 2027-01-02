@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run unit tests (dataloaders, forensic verifier & Croissant 1.1)
+      - name: Run unit tests (dataloaders, forensic verifier, Croissant 1.1 & Copy Gate v4.0)
         run: python3 -m unittest discover -s tests -v
       - name: Validate MLCommons Croissant 1.1 + RAI manifest
         run: python3 tools/validate_croissant.py croissant.json
@@ -26,3 +26,7 @@ jobs:
           python3 tools/eval_sitepulse_benchmark.py --null-baseline --md-out /tmp/scorecard_null.md
       - name: Verify Hugging Face Datasets / Parquet Exporter
         run: python3 tools/export_hf_parquet.py --out /tmp/sitepulse_hf_smoke --format auto
+      - name: Enforce Bilingual Copy & Data Truth Gate v4.0 + 60-item Eval Benchmark
+        run: |
+          python3 tools/frontier_peer_scanner.py --offline --md-out /tmp/copy_gate_report.md
+          python3 -c "import json; rows=[json.loads(l) for l in open('schemas/benchmarks/bilingual_copy_eval_v1.jsonl') if l.strip()]; assert len(rows)>=60, f'Expected >=60 eval items, got {len(rows)}'; print(f'Verified {len(rows)} frozen bilingual eval benchmark items.')"
