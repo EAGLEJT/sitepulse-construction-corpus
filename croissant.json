@@ -1,0 +1,173 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "SitePulse Construction Multimodal Corpus",
+  "alternateName": "sitepulse-construction-corpus",
+  "version": "2.1.0",
+  "datePublished": "2027-01-02",
+  "url": "https://sitepulsefoundry.com/",
+  "sameAs": [
+    "https://github.com/EAGLEJT/sitepulse-construction-corpus",
+    "https://starter.sitepulsefoundry.com/",
+    "https://sitepulse-foundry.cloud.run/datasets"
+  ],
+  "description": "Sovereign, non-web-scraped, rights-cleared multimodal physical-world civil, structural, and hydraulic construction engineering corpus captured in Taiwan. Audited Release v2.0.1 comprises 1,164 field photos (1,084 QA/QC frames with 401 causal Before/After defect-to-remediation pairs and 2,899 COCO boxes including 483 localized defect boxes), 31 CAD revision delta pairs (62 zero-text-layer 2800px rasterized PDFs + 60 linked site verification photos + bilingual PE-grade RFI rationales), and 38 muted 24fps H.264 action clips (376.5s) paired with 102 relative-time hydraulic/RTK/instrument telemetry series.",
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "SitePulse — an INLUX Data Foundry",
+    "url": "https://sitepulsefoundry.com/",
+    "email": "licensing@sitepulsefoundry.com"
+  },
+  "publisher": {
+    "@type": "sc:Organization",
+    "name": "INLUX",
+    "url": "https://sitepulsefoundry.com/"
+  },
+  "license": "https://github.com/EAGLEJT/sitepulse-construction-corpus/blob/main/COMMERCIAL_LICENSE_TERMS.md",
+  "inLanguage": [
+    "zh-TW",
+    "en"
+  ],
+  "keywords": [
+    "construction computer vision",
+    "before-after defect remediation",
+    "structural concrete inspection",
+    "construction PPE safety",
+    "CAD drawing revision delta",
+    "engineering RFI multimodal VLM",
+    "physical AI",
+    "edge action video",
+    "hydraulic telemetry",
+    "EU AI Act provenance"
+  ],
+  "isLiveDataset": true,
+  "citeAs": "@dataset{sitepulse_construction_corpus_2027, title={SitePulse Construction Multimodal Corpus: Causal QA/QC Pairs, CAD Revision Deltas, and Edge Action Telemetry}, author={{SitePulse Data Foundry (INLUX)}}, year={2027}, version={2.1.0}, url={https://github.com/EAGLEJT/sitepulse-construction-corpus}}",
+  "rai:dataCollection": "Originally captured inside private civil, structural, and hydraulic engineering supervision workflows in Taiwan across active construction trades (structural concrete, rebar, steelwork, hydraulic drainage, earthwork/geotech, pavement, waterproofing, and occupational safety). Zero web scraping or third-party social media harvesting.",
+  "rai:dataCollectionType": [
+    "Direct measurement",
+    "Field supervision photography",
+    "Engineering drawing revision archives",
+    "Physical inspection instrument logs"
+  ],
+  "rai:dataCollectionTimeframe": "Multi-project supervision archive spanning daylight, overcast, night, rain, and typhoon conditions; relative-time normalization applied to all sensor series.",
+  "rai:dataPreprocessingProtocol": "Mandatory 2-stage binary + visual forensic compliance gate before release: (1) Stage-1 automated binary audit enforcing 0 JPEG EXIF/APP1/GPS segments, 0 MP4 audio tracks/GPS atoms, 0 PDF /Font text layers (permanent title-block/seal redaction + 2800px rasterization), 0 QR codes (zbarimg + 2x2 tiled OCR), and 0% cross-batch SHA-256 hash duplication; (2) Stage-2 visual & semantic inspection rejecting contract pricing/budget sheets, drawing-index cover pages, government/municipal watermarked topo maps, PII text strings, and VLM repetition artifacts.",
+  "rai:dataAnnotationProtocol": "Bilingual Traditional Chinese + domain-verified Technical English supervisor notes paired with COCO-format bounding boxes (workers, PPE, heavy machinery, and 8 civil defect classes), measured CAD pixel-delta percentages (1.04%-19.60% geometry revisions plus zero-deviation as-built controls), and PE-grade RFI rationales.",
+  "rai:dataAnnotationPlatform": "Internal SitePulse multi-pass QA pipeline (YOLOv8m + YuNet + RapidOCR + VLM draft + human/cloud two-stage compliance verification).",
+  "rai:personalSensitiveInformation": "All worker faces, license plates, safety-vest/helmet IDs, site signboards, QR codes, project names, contractor seals, phone numbers, email addresses, WGS84 coordinates, and ambient audio tracks are permanently redacted or stripped prior to release (0 verified PII leaks in audited v2.0.1 bundles).",
+  "rai:dataBiases": "Geographic and climatic representation centers on East Asian / subtropical civil, structural, and hydraulic engineering practices (Taiwan building codes, reinforced concrete & flood-control infrastructure). Not intended to represent residential wood-frame construction norms in North America without domain adaptation.",
+  "rai:dataLimitations": "No raw media assets are hosted publicly in this repository; public files provide schemas, Croissant 1.1 metadata, synthetic examples, PyTorch-compatible dataloaders, and independent forensic verifiers. Full audited media bundles require an Evaluation Teaser request or Academic/Commercial license.",
+  "rai:dataUseCases": "Training, fine-tuning, and evaluating multimodal VLMs, defect-remediation causal reasoning models, construction safety/PPE detectors, architectural/structural CAD diff parsers, and embodied physical-AI construction agents.",
+  "rai:dataSocialImpact": "Improves worker safety monitoring, early structural defect detection, and engineering QA/QC documentation accuracy while protecting worker privacy through strict irreversible redaction and audio removal.",
+  "rai:dataMaintenancePlan": "Versioned incremental releases (monthly QA/QC & quarterly CAD/Video/Document drops) tracked via cross-batch SHA-256 deduplication ledgers and verifiable with tools/verify_release.py.",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "synthetic-samples-jsonl",
+      "name": "synthetic_samples.jsonl",
+      "description": "Public MIT-licensed synthetic schema samples covering SD-02 (QA/QC), SD-03 (CAD revisions), and SD-04 (edge video/telemetry) for instant zero-friction dataloader verification.",
+      "contentUrl": "schemas/examples/synthetic_samples.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "synthetic-example-public"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "qaqc-schema",
+      "name": "qaqc_multimodal_record.schema.json",
+      "contentUrl": "schemas/qaqc_multimodal_record.schema.json",
+      "encodingFormat": "application/schema+json"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "cad-schema",
+      "name": "cad_revision_record.schema.json",
+      "contentUrl": "schemas/cad_revision_record.schema.json",
+      "encodingFormat": "application/schema+json"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "edge-video-schema",
+      "name": "edge_video_sensor_record.schema.json",
+      "contentUrl": "schemas/edge_video_sensor_record.schema.json",
+      "encodingFormat": "application/schema+json"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "sd02_qaqc_multimodal",
+      "name": "SKU SD-01/SD-02: Multimodal QA/QC Before/After Defect Pairs",
+      "description": "1,084 audited field photos including 401 causal Before/After defect-to-remediation pairs, 2,899 COCO bounding boxes (483 defect boxes), 80 night/rain/typhoon frames, and bilingual ZH/EN supervisor reasoning notes.",
+      "field": [
+        { "@type": "cr:Field", "@id": "sd02_qaqc_multimodal/record_id", "name": "record_id", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "record_id" } } },
+        { "@type": "cr:Field", "@id": "sd02_qaqc_multimodal/pair_id", "name": "pair_id", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "pair_id" } } },
+        { "@type": "cr:Field", "@id": "sd02_qaqc_multimodal/pair_stage", "name": "pair_stage", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "pair_stage" } } },
+        { "@type": "cr:Field", "@id": "sd02_qaqc_multimodal/trade", "name": "trade", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "trade" } } },
+        { "@type": "cr:Field", "@id": "sd02_qaqc_multimodal/engineering_note_en", "name": "engineering_note_en", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "engineering_note_en" } } },
+        { "@type": "cr:Field", "@id": "sd02_qaqc_multimodal/remediation_note_en", "name": "remediation_note_en", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "remediation_note_en" } } }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "sd03_cad_revisions",
+      "name": "SKU SD-03: CAD Drawing Revision Deltas & Bilingual PE RFIs",
+      "description": "31 CAD revision pairs (26 geometry revisions with 1.04%-19.60% measured pixel delta + 5 zero-deviation control pairs), 62 rasterized 2800px zero-/Font PDFs, and 60 linked site verification photos.",
+      "field": [
+        { "@type": "cr:Field", "@id": "sd03_cad_revisions/pair_id", "name": "pair_id", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "pair_id" } } },
+        { "@type": "cr:Field", "@id": "sd03_cad_revisions/discipline", "name": "discipline", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "discipline" } } },
+        { "@type": "cr:Field", "@id": "sd03_cad_revisions/pixel_delta_pct", "name": "pixel_delta_pct", "dataType": "sc:Float", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "pixel_delta_pct" } } },
+        { "@type": "cr:Field", "@id": "sd03_cad_revisions/rfi_summary_en", "name": "rfi_summary_en", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "rfi_summary_en" } } }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "sd04_edge_video_sensor",
+      "name": "SKU SD-04: Muted Edge Action Video & Relative-Time Telemetry",
+      "description": "38 muted 24fps H.264 civil/hydraulic action clips (376.5s) paired with 88 rainfall/culvert/RTK telemetry series, 14 physical instrument records, and 20 multi-epoch site frames.",
+      "field": [
+        { "@type": "cr:Field", "@id": "sd04_edge_video_sensor/asset_id", "name": "asset_id", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "asset_id" } } },
+        { "@type": "cr:Field", "@id": "sd04_edge_video_sensor/duration_sec", "name": "duration_sec", "dataType": "sc:Float", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "duration_sec" } } },
+        { "@type": "cr:Field", "@id": "sd04_edge_video_sensor/activity_label_en", "name": "activity_label_en", "dataType": "sc:Text", "source": { "fileObject": { "@id": "synthetic-samples-jsonl" }, "extract": { "column": "activity_label_en" } } }
+      ]
+    }
+  ]
+}

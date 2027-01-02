@@ -1,0 +1,22 @@
+name: SitePulse Corpus CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run unit tests (dataloaders, forensic verifier & Croissant 1.1)
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate MLCommons Croissant 1.1 + RAI manifest
+        run: python3 tools/validate_croissant.py croissant.json
+      - name: Run 30-second researcher quickstart harness
+        run: python3 tools/benchmark_quickstart.py

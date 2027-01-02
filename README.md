@@ -1,6 +1,11 @@
-# SitePulse Construction Multimodal Corpus (v2.0.1 Audited)
+# SitePulse Construction Multimodal Corpus (v2.1.0 Audited · MLCommons Croissant 1.1 + RAI)
 
-**Official Datasheets, COCO/JSONL Schemas, PyTorch-Compatible Dataloaders, Synthetic Examples, and Independent Forensic Compliance Verifier** for **SitePulse — an [INLUX](https://sitepulsefoundry.com/) Data Foundry** physical-world civil, structural, and hydraulic engineering corpus.
+[![SitePulse Corpus CI](https://github.com/EAGLEJT/sitepulse-construction-corpus/actions/workflows/ci.yml/badge.svg)](https://github.com/EAGLEJT/sitepulse-construction-corpus/actions/workflows/ci.yml)
+[![MLCommons Croissant 1.1 + RAI](https://img.shields.io/badge/MLCommons%20Croissant-1.1%20%2B%20RAI-10b981)](./croissant.json)
+[![EU AI Act Art. 10](https://img.shields.io/badge/EU%20AI%20Act%20Art.%2010-Provenance%20Ready-38bdf8)](./COMPLIANCE_ATTESTATION.md)
+[![Instant Self-Serve Starter](https://img.shields.io/badge/Starter%20Pack-%24299%20Academic%20%7C%20%24990%20Startup-e2b86b)](https://starter.sitepulsefoundry.com/)
+
+**Official MLCommons Croissant 1.1 + Responsible AI Metadata ([`croissant.json`](./croissant.json)), Datasheets, COCO/JSONL Schemas, PyTorch-Compatible Dataloaders, Two-Stage Forensic Compliance Attestation ([`COMPLIANCE_ATTESTATION.md`](./COMPLIANCE_ATTESTATION.md)), and Commercial/Subscription License Terms ([`COMMERCIAL_LICENSE_TERMS.md`](./COMMERCIAL_LICENSE_TERMS.md))** for **SitePulse — an [INLUX](https://sitepulsefoundry.com/) Data Foundry** physical-world civil, structural, and hydraulic engineering corpus.
 
 > **Live Specimen Portal & Enterprise Inquiries:** **[https://sitepulsefoundry.com/](https://sitepulsefoundry.com/)** (`https://sitepulse-foundry.cloud.run/datasets`)
 > **Instant Self-Serve Starter Packs (Academic `$299` / Startup `$990`):** **[https://starter.sitepulsefoundry.com/](https://starter.sitepulsefoundry.com/)**
@@ -9,7 +14,21 @@
 
 ---
 
-## Audited Corpus Ledger (`Release v2.0.1`)
+## 30-Second Researcher Quickstart (Zero Dependencies)
+
+Verify our **NeurIPS 2026–ready MLCommons Croissant 1.1 + RAI** metadata, run all dataloader/forensic tests, or audit any delivered SitePulse Teaser/Master archive in one command:
+
+```bash
+git clone https://github.com/EAGLEJT/sitepulse-construction-corpus.git
+cd sitepulse-construction-corpus
+python3 tools/benchmark_quickstart.py
+# Or audit & profile an extracted Evaluation Teaser / Master bundle directly:
+python3 tools/benchmark_quickstart.py --bundle /path/to/SitePulse-Construction-QAQC-v1-TEASER-24
+```
+
+---
+
+## Audited Corpus Ledger (`Release v2.0.1` · Croissant Manifest `v2.1.0`)
 
 All assets are originally captured inside private civil, structural, and hydraulic engineering supervision workflows in **Taiwan** — providing a **sovereign, non-China, rights-cleared IP provenance chain** (zero web scraping, full file-level SHA-256 chain of custody, EU AI Act Article 10 provenance ready).
 
@@ -22,14 +41,15 @@ All assets are originally captured inside private civil, structural, and hydraul
 
 ---
 
-## Independent Forensic Compliance Guarantees
+## Independent Forensic Compliance Guarantees ([Full Attestation →](./COMPLIANCE_ATTESTATION.md))
 
-Every commercial Master Pack and buyer Evaluation Teaser Pack is machine-audited and visually inspected prior to release:
+Every commercial Master Pack and buyer Evaluation Teaser Pack must pass our **2-stage binary + visual forensic release gate** prior to release:
 
 - **0 EXIF / 0 GPS Metadata** — All JPEG APP1/EXIF and MP4 GPS atoms stripped and binary-verified.
 - **0 PII / 0 QR Codes** — Multi-pass visual redaction (faces, license plates, vests, helmets, site signboards, QR codes verified with `zbarimg` + 2x2 tiled OCR).
 - **0 `/Font` PDF Text Layers** — All CAD revision PDFs are permanently redacted over title blocks & PE seals and rasterized with zero recoverable text layers.
 - **0 Audio Tracks** — All MP4 action clips are 100% muted (zero voice/ambient audio PII).
+- **0 Pricing Sheets / 0 Municipal Watermarks** — Stage-2 visual review automatically quarantines any change-order pricing table, drawing index, or watermarked municipal topo map before shipping.
 - **100% SHA-256 Chain of Custody** — Every released file is hashed and verifiable using our open-source tool below.
 
 ---
@@ -40,6 +60,7 @@ Any data team or academic reviewer evaluating a **SitePulse Evaluation Teaser Pa
 
 ```bash
 python3 tools/verify_release.py /path/to/extracted_sitepulse_bundle
+python3 tools/validate_croissant.py croissant.json
 ```
 
 What it verifies automatically:
@@ -48,7 +69,7 @@ What it verifies automatically:
 3. **Binary PDF `/Font` scan** confirming `0` hidden text layers across all `.pdf` CAD sheets.
 4. **JSONL parse & PII leak scan** confirming valid JSON objects with zero raw phone numbers, email addresses, or unredacted WGS84 coordinate strings.
 
-Run the verifier and dataloader unit test suites:
+Run the verifier, Croissant 1.1 validator, and dataloader unit test suites:
 
 ```bash
 python3 -m unittest discover -s tests -v
